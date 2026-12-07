@@ -8,7 +8,7 @@ const publications = [
     "authors": "S. Dey, R. Pal, S. Biswas",
     "venue": "Biomedical Engineering, IntechOpen, 2022",
     "link": "https://doi.org/10.5772/intechopen.103075",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@incollection{Dey2022ECGDeepLearning,
   author = {Sumagna Dey and Rohan Pal and Saptarshi Biswas},
   title = {Deep Learning Algorithms for Efficient Analysis of ECG Signals to Detect Heart Disorders},
@@ -31,7 +31,7 @@ const publications = [
     "authors": "S. Biswas, A. Biswas, Y. Mudryk, P. Singh",
     "venue": "Acta Materialia, vol. 321, article 122833, 2026",
     "link": "https://doi.org/10.1016/j.actamat.2026.122833",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "preprint": "https://doi.org/10.2139/ssrn.6828600",
     "bibtex": `@article{Biswas2026MagnoCluster,
   title = {MagnoCluster: A physics-informed unsupervised learning framework for interpretable classification of magnetocaloric materials},
@@ -63,7 +63,8 @@ const publications = [
       "year": 2026,
       "title": "RevCRN: Reversible Analog Computation using Chemical Reaction Networks",
       "authors": "S. Biswas, J. I. Lathrop, R. D. Parshad",
-      "venue": "Under review, 2026 · Ph.D. Research Area",
+      "venue": "Under review, 2026",
+      "role": "Ph.D. Research Area",
       "link": "https://arxiv.org/abs/2608.11362",
       "bibtex": `@misc{biswas2026revcrnreversibleanalogcomputation,
       title={RevCRN: Reversible Analog Computation using Chemical Reaction Networks},
@@ -88,7 +89,8 @@ const publications = [
     "year": 2026,
     "title": "Some recent results on biological control models with pest-predator dependent functional response and additional food",
     "authors": "A. Banerjee, K. Goyal, S. Biswas, U. Verma, R. D. Parshad",
-    "venue": "Under review, 2026 · Collaboration during Ph.D."
+    "venue": "Under review, 2026",
+    "role": "Collaboration During Ph.D."
   },
 
   {
@@ -99,7 +101,7 @@ const publications = [
     "authors": "A. Nachnani, K. Li-Caldwell, S. Biswas, P. Sharma, G. Ouyang, P. Singh",
     "venue": "Physical Review Materials, vol. 9, no. 8, pp. 1–13, 2025",
     "link": "https://doi.org/10.1103/w6m3-ymsf",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "preprint": "https://arxiv.org/abs/2504.19787",
     "bibtex": `@article{Nachnani2025FeBasedSoftMagneticAlloys,
   title = {Interpretable machine learning-guided design of Fe-based soft magnetic alloys},
@@ -124,7 +126,7 @@ const publications = [
     "authors": "S. Biswas, S. Dey, S. Nath",
     "venue": "AppliedMath, vol. 5, no. 1, article 8, 2025",
     "link": "https://doi.org/10.3390/appliedmath5010008",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@Article{Biswas2025LRTRA,
   AUTHOR = {Biswas, Saptarshi and Dey, Sumagna and Nath, Subhrapratim},
   TITLE = {Learning Rate Tuner with Relative Adaptation (LRT-RA): Road to Sustainable Computing},
@@ -146,7 +148,7 @@ const publications = [
     "authors": "S. Biswas, S. Dey, P. Nath, S. Nath",
     "venue": "Computational Biology and Chemistry, vol. 99, 2022",
     "link": "https://doi.org/10.1016/j.compbiolchem.2022.107696",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@article{Biswas2022CipherConstrainedEncoding,
   title = {Cipher constrained encoding for constraint optimization in extended nucleic acid memory},
   journal = {Computational Biology and Chemistry},
@@ -277,7 +279,7 @@ const publications = [
     "authors": "S. Biswas, T. Ghosh, S. Nath",
     "venue": "IEEE VLSI Device Circuit and System (VLSI DCS), Kolkata, India, pp. 148–153, 2022",
     "link": "https://doi.org/10.1109/VLSIDCS53788.2022.9811440",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@INPROCEEDINGS{Biswas2022RunLengthEncodingENAM,
   author = {Biswas, Saptarshi and Ghosh, Trishita and Nath, Subhrapratim},
   booktitle = {2022 IEEE VLSI Device Circuit and System (VLSI DCS)},
@@ -415,7 +417,7 @@ const publications = [
     "authors": "U. Verma, K. Goyal, S. Biswas, J. I. Lathrop, R. D. Parshad",
     "venue": "arXiv preprint, 2026",
     "link": "https://doi.org/10.48550/arXiv.2606.26340",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@misc{Verma2026FoodModelsFunctionalResponse,
   title = {An Investigation of Additional Food Models with Generalised Functional Response},
   author = {Urvashi Verma and Kanishka Goyal and Saptarshi Biswas and James I. Lathrop and Rana D. Parshad},
@@ -434,7 +436,7 @@ const publications = [
     "authors": "S. Biswas, S. Dey",
     "venue": "TechRxiv preprint, 2023",
     "link": "https://doi.org/10.36227/techrxiv.21980120.v1",
-    "role": "Collaboration during Ph.D.",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@article{Biswas2023RelativeLearningRateAdaptation,
   author = {Saptarshi Biswas and Sumagna Dey},
   title = {Relative Learning Rate Adaptation on Loss Feedback},
@@ -465,7 +467,7 @@ function publicationsForCategory(type) {
   return publications.flatMap(pub => {
     if (pub.type === type) return [pub];
     if (type === "preprint" && pub.alsoPreprint) {
-      return [{ ...pub, type, venue: `arXiv preprint, ${pub.year} · Ph.D. Research Area` }];
+      return [{ ...pub, type, venue: `arXiv preprint, ${pub.year}` }];
     }
     return [];
   });
