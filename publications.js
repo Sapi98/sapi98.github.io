@@ -8,6 +8,7 @@ const publications = [
     "authors": "S. Dey, R. Pal, S. Biswas",
     "venue": "Biomedical Engineering, IntechOpen, 2022",
     "link": "https://doi.org/10.5772/intechopen.103075",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@incollection{Dey2022ECGDeepLearning,
   author = {Sumagna Dey and Rohan Pal and Saptarshi Biswas},
   title = {Deep Learning Algorithms for Efficient Analysis of ECG Signals to Detect Heart Disorders},
@@ -30,6 +31,8 @@ const publications = [
     "authors": "S. Biswas, A. Biswas, Y. Mudryk, P. Singh",
     "venue": "Acta Materialia, vol. 321, article 122833, 2026",
     "link": "https://doi.org/10.1016/j.actamat.2026.122833",
+    "role": "Collaboration During Ph.D.",
+    "preprint": "https://doi.org/10.2139/ssrn.6828600",
     "bibtex": `@article{Biswas2026MagnoCluster,
   title = {MagnoCluster: A physics-informed unsupervised learning framework for interpretable classification of magnetocaloric materials},
   author = {Biswas, Saptarshi and Biswas, Anis and Mudryk, Yaroslav and Singh, Prashant},
@@ -55,12 +58,13 @@ const publications = [
   // },
 
     {
-      "type": "preprint",
-      "typeLabel": "Preprints",
+      "type": "under-review",
+      "alsoPreprint": true,
       "year": 2026,
       "title": "RevCRN: Reversible Analog Computation using Chemical Reaction Networks",
       "authors": "S. Biswas, J. I. Lathrop, R. D. Parshad",
-      "venue": "arXiv preprint, 2026",
+      "venue": "Under review, 2026",
+      "role": "Ph.D. Research Area",
       "link": "https://arxiv.org/abs/2608.11362",
       "bibtex": `@misc{biswas2026revcrnreversibleanalogcomputation,
       title={RevCRN: Reversible Analog Computation using Chemical Reaction Networks},
@@ -73,22 +77,20 @@ const publications = [
     }`
   },
   {
-      "type": "preprint",
-      "typeLabel": "Preprints",
-      "year": 2025,
-      "title": "Interpretable machine learning-guided design of Fe-based soft magnetic alloys",
-      "authors": "A. Nachnani, K. Li-Caldwell, S. Biswas, P. Sharma, G. Ouyang, P. Singh",
-      "venue": "arXiv preprint (later published in Physical Review Materials), 2025",
-      "link": "https://arxiv.org/abs/2504.19787",
-      "bibtex": `@misc{nachnani2025interpretablemachinelearningguideddesign,
-      title={Interpretable machine learning-guided design of Fe-based soft magnetic alloys},
-      author={Aditi Nachnani and Kai K. Li-Caldwell and Saptarshi Biswas and Prince Sharma and Gaoyuan Ouyang and Prashant Singh},
-      year={2025},
-      eprint={2504.19787},
-      archivePrefix={arXiv},
-      primaryClass={cond-mat.mtrl-sci},
-      url={https://arxiv.org/abs/2504.19787}
-    }`
+    "type": "under-review",
+    "year": 2026,
+    "title": "Real-Time Simulation of Chemical Reaction Networks using Oracle Pointer Machines",
+    "authors": "S. Biswas",
+    "role": "Ph.D. Research Area",
+    "venue": "Under review, 2026. Extended version of the CiE 2025 paper, including proofs of the conference results and an extension to parallel Oracle Storage Modification Machines."
+  },
+  {
+    "type": "under-review",
+    "year": 2026,
+    "title": "Some recent results on biological control models with pest-predator dependent functional response and additional food",
+    "authors": "A. Banerjee, K. Goyal, S. Biswas, U. Verma, R. D. Parshad",
+    "venue": "Under review, 2026",
+    "role": "Collaboration During Ph.D."
   },
 
   {
@@ -99,6 +101,8 @@ const publications = [
     "authors": "A. Nachnani, K. Li-Caldwell, S. Biswas, P. Sharma, G. Ouyang, P. Singh",
     "venue": "Physical Review Materials, vol. 9, no. 8, pp. 1–13, 2025",
     "link": "https://doi.org/10.1103/w6m3-ymsf",
+    "role": "Collaboration During Ph.D.",
+    "preprint": "https://arxiv.org/abs/2504.19787",
     "bibtex": `@article{Nachnani2025FeBasedSoftMagneticAlloys,
   title = {Interpretable machine learning-guided design of Fe-based soft magnetic alloys},
   author = {Nachnani, Aditi and Li-Caldwell, Kai K. and Biswas, Saptarshi and Sharma, Prince and Ouyang, Gaoyuan and Singh, Prashant},
@@ -120,8 +124,9 @@ const publications = [
     "year": 2025,
     "title": "Learning Rate Tuner with Relative Adaptation (LRT-RA): Road to Sustainable Computing",
     "authors": "S. Biswas, S. Dey, S. Nath",
-    "venue": "AppliedMath, vol. 5, no. 8, 2025",
+    "venue": "AppliedMath, vol. 5, no. 1, article 8, 2025",
     "link": "https://doi.org/10.3390/appliedmath5010008",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@Article{Biswas2025LRTRA,
   AUTHOR = {Biswas, Saptarshi and Dey, Sumagna and Nath, Subhrapratim},
   TITLE = {Learning Rate Tuner with Relative Adaptation (LRT-RA): Road to Sustainable Computing},
@@ -143,6 +148,7 @@ const publications = [
     "authors": "S. Biswas, S. Dey, P. Nath, S. Nath",
     "venue": "Computational Biology and Chemistry, vol. 99, 2022",
     "link": "https://doi.org/10.1016/j.compbiolchem.2022.107696",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@article{Biswas2022CipherConstrainedEncoding,
   title = {Cipher constrained encoding for constraint optimization in extended nucleic acid memory},
   journal = {Computational Biology and Chemistry},
@@ -252,6 +258,7 @@ const publications = [
     "authors": "S. Biswas",
     "venue": "Computability in Europe (CiE 2025), LNCS, Springer, Lisbon, Portugal, 2025",
     "link": "https://doi.org/10.1007/978-3-031-95908-0_13",
+    "role": "Ph.D. Research Area",
     "bibtex": `@InProceedings{Biswas2025ChemicalReactionNetworks,
   author = {Biswas, Saptarshi},
   editor = {Beckmann, Arnold and Oitavem, Isabel and Manea, Florin},
@@ -272,6 +279,7 @@ const publications = [
     "authors": "S. Biswas, T. Ghosh, S. Nath",
     "venue": "IEEE VLSI Device Circuit and System (VLSI DCS), Kolkata, India, pp. 148–153, 2022",
     "link": "https://doi.org/10.1109/VLSIDCS53788.2022.9811440",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@INPROCEEDINGS{Biswas2022RunLengthEncodingENAM,
   author = {Biswas, Saptarshi and Ghosh, Trishita and Nath, Subhrapratim},
   booktitle = {2022 IEEE VLSI Device Circuit and System (VLSI DCS)},
@@ -390,7 +398,7 @@ const publications = [
     "year": 2025,
     "title": "Oracle Pointer Machines",
     "authors": "S. Biswas",
-    "venue": "M.S. Thesis, Iowa State University / ProQuest, 2025",
+    "venue": "Master’s thesis, Iowa State University, 2025 · ProQuest publication no. 31998837",
     "link": "https://www.proquest.com/dissertations-theses/oracle-pointer-machines/docview/3225638753/se-2",
     "bibtex": `@phdthesis{Biswas2025OraclePointerMachines,
   author = {Biswas, S.},
@@ -409,6 +417,7 @@ const publications = [
     "authors": "U. Verma, K. Goyal, S. Biswas, J. I. Lathrop, R. D. Parshad",
     "venue": "arXiv preprint, 2026",
     "link": "https://doi.org/10.48550/arXiv.2606.26340",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@misc{Verma2026FoodModelsFunctionalResponse,
   title = {An Investigation of Additional Food Models with Generalised Functional Response},
   author = {Urvashi Verma and Kanishka Goyal and Saptarshi Biswas and James I. Lathrop and Rana D. Parshad},
@@ -422,28 +431,12 @@ const publications = [
   {
     "type": "preprint",
     "typeLabel": "Preprints",
-    "year": 2026,
-    "title": "MagnoCluster: A Physics-Informed Unsupervised Learning Framework for Interpretable Classification of Magnetocaloric Materials",
-    "authors": "S. Biswas, A. Biswas, Y. Mudryk, P. Singh",
-    "venue": "SSRN preprint, 2026",
-    "link": "http://dx.doi.org/10.2139/ssrn.6828600",
-    "bibtex": `@misc{Biswas2026MagnoClusterSSRN,
-  title = {MagnoCluster: A Physics-Informed Unsupervised Learning Framework for Interpretable Classification of Magnetocaloric Materials},
-  author = {Saptarshi Biswas and Anis Biswas and Yaroslav Mudryk and Prashant Singh},
-  year = {2026},
-  archivePrefix = {SSRN},
-  url = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6828600},
-  doi = {https://dx.doi.org/10.2139/ssrn.6828600}
-}`
-  },
-  {
-    "type": "preprint",
-    "typeLabel": "Preprints",
     "year": 2023,
     "title": "Relative Learning Rate Adaptation on Loss Feedback",
     "authors": "S. Biswas, S. Dey",
     "venue": "TechRxiv preprint, 2023",
     "link": "https://doi.org/10.36227/techrxiv.21980120.v1",
+    "role": "Collaboration During Ph.D.",
     "bibtex": `@article{Biswas2023RelativeLearningRateAdaptation,
   author = {Saptarshi Biswas and Sumagna Dey},
   title = {Relative Learning Rate Adaptation on Loss Feedback},
@@ -460,14 +453,25 @@ const publications = [
 ];
 
 
-const categoryOrder = ["book", "journal", "conference", "thesis", "preprint"];
+const categoryOrder = ["book", "journal", "conference", "under-review", "thesis", "preprint"];
 const categoryLabels = {
   book: "Book Chapter",
   journal: "Journal Papers",
   conference: "Conference Papers",
-  thesis: "Thesis and Dissertations",
+  "under-review": "Papers Under Review",
+  thesis: "Theses and Dissertations",
   preprint: "Preprints"
 };
+
+function publicationsForCategory(type) {
+  return publications.flatMap(pub => {
+    if (pub.type === type) return [pub];
+    if (type === "preprint" && pub.alsoPreprint) {
+      return [{ ...pub, type, venue: `arXiv preprint, ${pub.year}` }];
+    }
+    return [];
+  });
+}
 
 function sortPubs(pubs) {
   return [...pubs].sort((a, b) => (b.year - a.year) || a.title.localeCompare(b.title));
@@ -478,7 +482,7 @@ function renderAllSummary() {
     <section class="pub-total-block">
       <div>
         <p class="eyebrow">All categories</p>
-        <h3>Peer Reviewed Publications, Preprints, and Theses</h3>
+        <h3>Publications, Manuscripts Under Review, Preprints, and Theses</h3>
       </div>
       <span>${publications.length} total works</span>
     </section>
@@ -494,6 +498,10 @@ function renderCard(pub, index) {
     ? `<a class="btn btn-small btn-soft" href="${pub.link}" target="_blank" rel="noopener">View</a>`
     : "";
 
+  const preprint = pub.preprint
+    ? `<a class="btn btn-small btn-soft" href="${pub.preprint}" target="_blank" rel="noopener">Preprint</a>`
+    : "";
+
   return `
     <article class="publication-card" data-type="${pub.type}">
       <div class="pub-topline">
@@ -503,9 +511,11 @@ function renderCard(pub, index) {
       <h3>${pub.title}</h3>
       <p class="pub-authors">${highlightMyName(pub.authors)}</p>
       <p class="pub-venue">${pub.venue}</p>
+      ${pub.role ? `<p class="pub-venue"><small>${pub.role}</small></p>` : ""}
       <div class="pub-actions">
         ${view}
-        <button class="btn btn-small btn-soft bib-toggle" type="button">BibTeX</button>
+        ${preprint}
+        ${pub.bibtex ? '<button class="btn btn-small btn-soft bib-toggle" type="button">BibTeX</button>' : ""}
       </div>
       <pre class="bibtex" hidden>${pub.bibtex || ""}</pre>
     </article>
@@ -534,9 +544,9 @@ function renderPublications(filter = "all") {
 
   container.innerHTML = filter === "all"
     ? renderAllSummary() + categoryOrder
-      .map(type => renderCategory(type, publications.filter(pub => pub.type === type)))
+      .map(type => renderCategory(type, publicationsForCategory(type)))
       .join("")
-    : renderCategory(filter, publications.filter(pub => pub.type === filter));
+    : renderCategory(filter, publicationsForCategory(filter));
 
   setupBibToggles();
 }
