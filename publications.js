@@ -59,6 +59,7 @@ const publications = [
 
     {
       "type": "under-review",
+      "alsoPreprint": true,
       "year": 2026,
       "title": "RevCRN: Reversible Analog Computation using Chemical Reaction Networks",
       "authors": "S. Biswas, J. I. Lathrop, R. D. Parshad",
@@ -457,8 +458,18 @@ const categoryLabels = {
   conference: "Conference Papers",
   "under-review": "Papers Under Review",
   thesis: "Theses and Dissertations",
-  preprint: "Additional Preprints"
+  preprint: "Preprints"
 };
+
+function publicationsForCategory(type) {
+  return publications.flatMap(pub => {
+    if (pub.type === type) return [pub];
+    if (type === "preprint" && pub.alsoPreprint) {
+      return [{ ...pub, type, venue: `arXiv preprint, ${pub.year} · Ph.D. Research Area` }];
+    }
+    return [];
+  });
+}
 
 function sortPubs(pubs) {
   return [...pubs].sort((a, b) => (b.year - a.year) || a.title.localeCompare(b.title));
@@ -531,9 +542,9 @@ function renderPublications(filter = "all") {
 
   container.innerHTML = filter === "all"
     ? renderAllSummary() + categoryOrder
-      .map(type => renderCategory(type, publications.filter(pub => pub.type === type)))
+      .map(type => renderCategory(type, publicationsForCategory(type)))
       .join("")
-    : renderCategory(filter, publications.filter(pub => pub.type === filter));
+    : renderCategory(filter, publicationsForCategory(filter));
 
   setupBibToggles();
 }
